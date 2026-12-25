@@ -4,7 +4,6 @@ Browser-side LightGBM prototype that identifies pets likely to wait more than 10
 
 ## Live Demo
 - **Netlify Demo:** https://musical-medovik-10906b.netlify.app/
-- **Kaggle Notebook:** https://www.kaggle.com/code/kumarharsh11/long-waiters-petfinder-ai-fur-good-notebook
 
 ## What it does
 1. Enter a pet's profile (type, age, breed, fee, photo count, description length, etc.).
